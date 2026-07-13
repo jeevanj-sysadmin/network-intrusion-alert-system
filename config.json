@@ -1,0 +1,16 @@
+{
+    "log_file": "/var/log/secure",
+    "failed_attempt_threshold": 5,
+    "time_window_seconds": 120,
+    "block_duration_seconds": 3600,
+    "whitelist": ["127.0.0.1"],
+    "enable_email_alerts": false,
+    "email": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender": "your_email@gmail.com",
+        "password": "your_app_password",
+        "receiver": "admin_email@gmail.com"
+    },
+    "enable_auto_block": true
+}
